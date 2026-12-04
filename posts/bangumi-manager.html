@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>番剧管理系统 · oledian 的小站</title>
+<meta name="description" content="oledian 的个人站：记录影视小说游戏的感受，发布作品，写下每天的心情">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../feed.xml">
+<script src="../assets/js/lang.js"></script>
+</head>
+<body class="theme-dark">
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;次元凸破恋战姬：披着剧情向外衣的萌作，高开低走&quot;, &quot;视频墙 · VideoWall（Android 版）&quot;, &quot;流星世界演绎者：好世界观被商业分割毁了一半&quot;, &quot;视频墙 · VideoWall（macOS 版）&quot;, &quot;osu! 歌曲播放器&quot;, &quot;图书管理&quot;, &quot;壁纸管理器 · Wallpaper Manager&quot;, &quot;番剧管理系统&quot;]'>
+  <canvas id="fire-canvas"></canvas>
+  <div class="intro-titles" id="intro-titles"></div>
+  <div class="intro-name" id="intro-name">oledian</div>
+  <button id="skip-intro" class="skip-intro">跳过</button>
+</div>
+<div class="site-banner" data-banner="1">
+  <div class="banner-art"></div>
+  <div class="banner-inner">
+    <div class="brand">
+      <a href="../index.html" class="site-name">oledian 的小站</a>
+      <p class="tagline">在看、在玩、在想、在写</p>
+    </div>
+    <nav class="nav"><a href="../index.html">首页</a><a href="../reviews.html">评测</a><a href="../works.html">作品</a><a href="../links.html">推荐</a><a href="../about.html">关于</a><a href="#" class="lang-switch" id="lang-switch" data-lang="zh" title="中文 / English">EN</a></nav>
+  </div>
+</div>
+<div class="wrap">
+  <main class="main"><article class="post">
+  <div class="post-meta">
+    <span class="cat" style="--cat:#a97b32">作品</span><span class="media-type">桌面应用</span><span class="status-badge">已完成</span>
+    <time>2026-11-19</time>
+  </div>
+  <h1 class="post-title">番剧管理系统</h1>
+  
+  <div class="post-body"><h2 id="_1">这是什么</h2>
+<p>追番追到几百部之后，光靠脑子记「看到哪了、哪部想看、哪部弃了」根本不够。番剧管理系统是我自己做的一个本地桌面应用：把番剧资料、海报、收藏状态和观看进度全放进一个数据库，用海报墙浏览，双击就从上次的位置接着播。</p>
+<p><img alt="番剧管理系统界面" src="../assets/images/shot-bangumi-manager.webp" /></p>
+<h2 id="_2">怎么用</h2>
+<ol>
+<li>打开 <code>/Applications/番剧管理系统-最新版.app</code>，左侧是按介质、系列、标签分类的目录树（比如「所有已入库番剧 2189」「动视 B7 (1306)」「七大罪 (6)」）。</li>
+<li>主区域是海报墙，上方可以按起始年月、标签、评分、上映时间筛选排序；搜索框支持标题、别名和拼音首字母。</li>
+<li>想补充资料就点顶部「同步」（从网络拉番剧索引）或「导入」（扫描本地文件夹）；有备份的话也能从备份恢复。</li>
+<li>双击海报开始播放，会从上次的位置续播；播放器支持弹幕和字幕。看完在右键菜单或工具里设置收藏状态（想看 / 在看 / 看完）和评分。</li>
+<li>想换个看法就切「照片墙」或「分页」视图，顶部「工具」里有评分分布、在看进度汇总等统计。</li>
+</ol>
+<p><strong>小技巧</strong>：搜索时支持拼音首字母，中文名记不全也能找到；「多季合辑」把同一系列的几季归在一起管理。</p>
+<h2 id="_3">具体能做什么</h2>
+<ul>
+<li><strong>本地数据库</strong>：番剧资料、海报、收藏状态、播放进度都存在本机 <code>bgm_desktop.db</code>，不依赖在线服务。</li>
+<li><strong>海报墙浏览</strong>：封面网格 + 照片墙 + 分页三种视图，顶部筛选按年月、标签、评分、上映时间，排序可选。</li>
+<li><strong>搜索</strong>：标题、别名、拼音首字母都能搜，输入关键字实时过滤。</li>
+<li><strong>同步与导入</strong>：从网络同步番剧索引和收藏状态，或扫描本地文件夹批量导入；支持按文件夹拆成多季、多季合辑清单导出 CSV。</li>
+<li><strong>播放与续播</strong>：双击从上次位置接着播；调用外部媒体播放器或内嵌播放器，支持弹幕（自动寻找匹配弹幕）和字幕。</li>
+<li><strong>收藏与评分</strong>：设置想看 / 在看 / 看完，打星评分；顶部工具提供评分分布、在看进度汇总。</li>
+<li><strong>海报管理</strong>：多来源海报，可保存多个版本、切换、导入本地图片、清理缓存；找不到封面时会去豆瓣等来源找。</li>
+<li><strong>代理与设置</strong>：可配置网络代理、超时、默认播放器与各种行为偏好，设置改动会自动保存。</li>
+</ul>
+<h2 id="_4">一点想法</h2>
+<p>这个应用是典型的「自己的需求自己造」：番剧一多，光是找「上次看到第几集」就要翻半天。现在打开就是一整面海报墙，点哪部接着播哪部，看完顺手打个分——追番这件事终于有了个自己的档案室。</p></div>
+  
+  <div class="post-tags"><a class="tag" href="../tag-1.html">#工具</a> <a class="tag" href="../tag-19.html">#番剧</a> <a class="tag" href="../tag-15.html">#播放器</a> <a class="tag" href="../tag-3.html">#效率</a> <a class="tag" href="../tag-0.html">#AI生成</a></div>
+  <div class="post-nav"><a href="../index.html">← 返回首页</a></div>
+</article></main>
+  <footer class="footer">
+    <span>oledian 的小站 · 用文字记录，用心生活。</span>
+    <span class="footer-meta">© 2026 oledian · <a href="../feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>window.__siteLang="zh";</script>
+<script src="../assets/js/fire.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

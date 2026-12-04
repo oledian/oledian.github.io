@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VideoWall (Android): Your Pocket Video Wall · oledian's Site</title>
+<meta name="description" content="oledian's personal site: thoughts on games, books and films, personal projects, and daily notes">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../../feed.xml">
+<script src="../../assets/js/lang.js"></script>
+</head>
+<body class="theme-dark">
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;Dimension Totsu Lovers!!: A Bishoujo Game Disguised as a Story-driven One&quot;, &quot;VideoWall (Android): Your Pocket Video Wall&quot;, &quot;Ryuusei World Actor: A Great World Cut Short by Commercial Splitting&quot;, &quot;VideoWall (macOS): Your Own Video Wall&quot;, &quot;osu! Music Player: Listen to Your Beatmaps&quot;, &quot;Book Manager: A Bookshelf for Thousands of Ebooks&quot;, &quot;Wallpaper Manager: Taming Thousands of Wallpapers&quot;, &quot;Bangumi Manager: A Local Anime Library&quot;]'>
+  <canvas id="fire-canvas"></canvas>
+  <div class="intro-titles" id="intro-titles"></div>
+  <div class="intro-name" id="intro-name">oledian</div>
+  <button id="skip-intro" class="skip-intro">Skip</button>
+</div>
+<div class="site-banner" data-banner="1">
+  <div class="banner-art"></div>
+  <div class="banner-inner">
+    <div class="brand">
+      <a href="../index.html" class="site-name">oledian's Site</a>
+      <p class="tagline">Watching · Playing · Thinking · Writing</p>
+    </div>
+    <nav class="nav"><a href="../index.html">Home</a><a href="../reviews.html">Reviews</a><a href="../works.html">Works</a><a href="../links.html">Links</a><a href="../about.html">About</a><a href="#" class="lang-switch" id="lang-switch" data-lang="en" title="中文 / English">中文</a></nav>
+  </div>
+</div>
+<div class="wrap">
+  <main class="main"><article class="post">
+  <div class="post-meta">
+    <span class="cat" style="--cat:#a97b32">Works</span><span class="media-type">Android App</span><span class="status-badge">Completed</span>
+    <time>2026-12-04</time>
+  </div>
+  <h1 class="post-title">VideoWall (Android): Your Pocket Video Wall</h1>
+  
+  <div class="post-body"><h2 id="what-it-is">What it is</h2>
+<p>The Android build of VideoWall ("光影墙" / Guangying Wall) is a mobile version I made: it tiles the videos on your phone or tablet into a full grid, all playing and refreshing over time — but <strong>only one video has sound</strong>. Use it as a living wallpaper, or to see hundreds of saved videos at a glance.</p>
+<p><img alt="VideoWall Android interface" src="../../assets/images/shot-videowall-android.webp" /></p>
+<h2 id="how-to-use-it">How to use it</h2>
+<ol>
+<li>Open the app and pick "Folders" or "Playlists" in the sidebar, then choose a directory of videos.</li>
+<li>Videos fill the grid; tap "Start shuffle" in the top-right to begin playing and refreshing together.</li>
+<li>Tap any cell to make it the one with sound; its controls appear on the card.</li>
+<li>The search button finds videos by filename; switch between grid and list views from the top bar.</li>
+<li>Fullscreen playback supports picture-in-picture, so you can keep watching while using other apps.</li>
+</ol>
+<p><img alt="VideoWall Android folder view" src="../../assets/images/shot-videowall-android-folders.webp" /></p>
+<h2 id="what-it-can-do">What it can do</h2>
+<ul>
+<li><strong>Folder view</strong>: browse by directory — even hundreds of videos stay organized, and one tap starts a folder.</li>
+<li><strong>Playlists</strong>: group the videos you use often, without digging through folders again.</li>
+<li><strong>Shuffle settings</strong>: number of silent videos (3 / 4 / 5 / 6), refresh interval (15 / 30 / 45 / 60s), sound volume, and card size are all adjustable.</li>
+<li><strong>One voice</strong>: the wall stays muted except for one video, randomly switching tracks with a smooth volume fade.</li>
+<li><strong>Search and views</strong>: jump to any filename, and flip between grid and list whenever you like.</li>
+<li><strong>Picture-in-picture</strong>: shrink fullscreen playback into a floating window.</li>
+</ul>
+<h2 id="how-it-feels">How it feels</h2>
+<p>A phone screen is small, but lighting up a dozen video cells at once still feels more like "my own little TV" than it does on a computer. The tricky part was the shuffle scheduler — decoding too much at once gets hot and choppy, so I staggered refreshes for muted cells and cached thumbnails to keep it smooth.</p>
+<p>The same video wall also runs on macOS: <strong><a href="videowall.html">See the macOS version →</a></strong></p></div>
+  
+  <div class="post-tags"><a class="tag" href="../tag-1.html">#Tool</a> <a class="tag" href="../tag-9.html">#Android</a> <a class="tag" href="../tag-5.html">#Video</a> <a class="tag" href="../tag-3.html">#Wallpaper</a> <a class="tag" href="../tag-0.html">#AI Generated</a></div>
+  <div class="post-nav"><a href="../index.html">← Back to home</a></div>
+</article></main>
+  <footer class="footer">
+    <span>oledian's Site · Words written, life lived.</span>
+    <span class="footer-meta">© 2026 oledian · <a href="../../feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>window.__siteLang="en";</script>
+<script src="../../assets/js/fire.js"></script>
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

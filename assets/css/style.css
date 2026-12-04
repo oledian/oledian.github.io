@@ -370,9 +370,11 @@ body:not(.theme-dark) .banner-art { opacity: 0; }
 
 /* ---------- 作品网格 ---------- */
 .work-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; margin-top: 24px; }
-.work-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+.work-card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 16px;
   overflow: hidden; box-shadow: var(--shadow); transition: transform .25s, box-shadow .25s, border-color .25s; }
 .work-card:hover { transform: translateY(-4px); box-shadow: 0 14px 36px rgba(var(--tint-rgb),.16); border-color: rgba(var(--fire-rgb),.45); }
+.work-media { height: 180px; background-size: cover; background-position: center 38%;
+  background-color: var(--bg-deep); }
 .work-body { padding: 18px; }
 .work-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
 .work-meta time { font-size: 11px; color: var(--muted); margin-left: auto; }
@@ -522,6 +524,9 @@ body:not(.theme-dark) .banner-art { opacity: 0; }
   .card-desc { font-size: 12px; -webkit-line-clamp: 2; }
   .card-badge { font-size: 10px; left: 8px; top: 8px; padding: 2px 8px; }
   .card-more { padding-top: 8px; font-size: 11px; }
+  .work-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+  .work-media { height: 120px; }
+  .work-body { padding: 13px; }
   .list, .post { padding: 22px 20px; }
   .post-title { font-size: 25px; }
   .item-title { font-size: 17px; }

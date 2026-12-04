@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>osu! Music Player: Listen to Your Beatmaps · oledian's Site</title>
+<meta name="description" content="oledian's personal site: thoughts on games, books and films, personal projects, and daily notes">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../../feed.xml">
+<script src="../../assets/js/lang.js"></script>
+</head>
+<body class="theme-dark">
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;Dimension Totsu Lovers!!: A Bishoujo Game Disguised as a Story-driven One&quot;, &quot;VideoWall (Android): Your Pocket Video Wall&quot;, &quot;Ryuusei World Actor: A Great World Cut Short by Commercial Splitting&quot;, &quot;VideoWall (macOS): Your Own Video Wall&quot;, &quot;osu! Music Player: Listen to Your Beatmaps&quot;, &quot;Book Manager: A Bookshelf for Thousands of Ebooks&quot;, &quot;Wallpaper Manager: Taming Thousands of Wallpapers&quot;, &quot;Bangumi Manager: A Local Anime Library&quot;]'>
+  <canvas id="fire-canvas"></canvas>
+  <div class="intro-titles" id="intro-titles"></div>
+  <div class="intro-name" id="intro-name">oledian</div>
+  <button id="skip-intro" class="skip-intro">Skip</button>
+</div>
+<div class="site-banner" data-banner="1">
+  <div class="banner-art"></div>
+  <div class="banner-inner">
+    <div class="brand">
+      <a href="../index.html" class="site-name">oledian's Site</a>
+      <p class="tagline">Watching · Playing · Thinking · Writing</p>
+    </div>
+    <nav class="nav"><a href="../index.html">Home</a><a href="../reviews.html">Reviews</a><a href="../works.html">Works</a><a href="../links.html">Links</a><a href="../about.html">About</a><a href="#" class="lang-switch" id="lang-switch" data-lang="en" title="中文 / English">中文</a></nav>
+  </div>
+</div>
+<div class="wrap">
+  <main class="main"><article class="post">
+  <div class="post-meta">
+    <span class="cat" style="--cat:#a97b32">Works</span><span class="media-type">Cross-platform Desktop App</span><span class="status-badge">Completed</span>
+    <time>2026-11-26</time>
+  </div>
+  <h1 class="post-title">osu! Music Player: Listen to Your Beatmaps</h1>
+  
+  <div class="post-body"><h2 id="what-it-is">What it is</h2>
+<p>This is a music player I built. All those beatmap folders collected while playing osu! actually contain a lot of good music — I treat them as a local library: pick a folder, and it reads the title, artist, difficulty and background art from each map, then plays the audio like any normal music player — no game required.</p>
+<p><img alt="osu! Music Player interface" src="../../assets/images/shot-osu-player.webp" /></p>
+<h2 id="how-to-use-it">How to use it</h2>
+<ol>
+<li>Open the app and click the folder button at the bottom-right to pick your library directory.</li>
+<li>Choose an import mode: <strong>scan folders only</strong> (recommended — each subfolder is one song, <code>.osz</code> archives untouched) or <strong>extract <code>.osz</code> then scan</strong> (archives removed after extraction, with progress and zip-slip protection). Your choice is remembered.</li>
+<li>Metadata and background art are read automatically. Switch between three views: list, cover grid, or sliding album.</li>
+<li>Click a song to play. The mini player at the bottom handles play/pause, skip, seek and volume. The fullscreen player adds loop modes and a sleep timer.</li>
+<li>For lyrics, click the lyrics icon in the top bar to open a floating desktop window. If a song has none, search from the lyrics page (NetEase → LRCLIB) and save the result locally.</li>
+</ol>
+<p><strong>Play modes</strong>: loop and shuffle share one button that cycles "sequential → loop all → loop one → shuffle". Shuffling mixes the queue; returning to sequential restores the original order while keeping the current track.
+<strong>Sleep timer</strong>: in the fullscreen player, tap "Timer" for 15/30/45/60/90 minutes until auto-pause; the button shows the remaining time.</p>
+<h2 id="what-it-can-do">What it can do</h2>
+<ul>
+<li><strong>Two import modes</strong>: scan folders as-is, or extract <code>.osz</code> archives; maps are grouped into beatmap sets by folder.</li>
+<li><strong>Background art</strong>: parses <code>[Events]</code> for the background image and uses it as cover art and a blurred fullscreen backdrop.</li>
+<li><strong>Metadata</strong>: title, artist (Unicode preferred), creator, difficulty name, game mode, OD and AR are all read.</li>
+<li><strong>Three views</strong>: list, cover grid (hover to preview), and a sliding album with 3D cards, parallax background and depth lighting that hides the top bar for immersion.</li>
+<li><strong>Desktop lyrics</strong>: a floating window highlights each word karaoke-style, with pink-gold / cool-black / neon-cyan presets, custom colors and Retina-scaled text.</li>
+<li><strong>Lyric search &amp; cache</strong>: search online by title/artist and save locally; switching tracks clears the old lyrics immediately so they never carry over.</li>
+<li><strong>Playlists</strong>: the queue is whatever is on screen when you hit play — search an artist first and you'll only hear that artist's songs.</li>
+<li><strong>Follow the current track</strong>: after switching songs in the fullscreen player, returning to the main view auto-scrolls to the current one in all three views.</li>
+<li><strong>Cross-platform</strong>: built for macOS / Windows / Linux desktop, with an Android APK too; desktop lyrics work on macOS and Android.</li>
+</ul>
+<h2 id="a-thought">A thought</h2>
+<p>I made it because I didn't want to launch the game just to hear a few tracks. The beatmap files are already a music library — with titles, covers and difficulties — they just needed a player. Now when I listen, the desktop lights up word by word along with the lyrics. A little extravagant, but nice.</p></div>
+  
+  <div class="post-tags"><a class="tag" href="../tag-1.html">#Tool</a> <a class="tag" href="../tag-21.html">#osu</a> <a class="tag" href="../tag-14.html">#Music</a> <a class="tag" href="../tag-13.html">#Lyrics</a> <a class="tag" href="../tag-0.html">#AI Generated</a></div>
+  <div class="post-nav"><a href="../index.html">← Back to home</a></div>
+</article></main>
+  <footer class="footer">
+    <span>oledian's Site · Words written, life lived.</span>
+    <span class="footer-meta">© 2026 oledian · <a href="../../feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>window.__siteLang="en";</script>
+<script src="../../assets/js/fire.js"></script>
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

@@ -11,7 +11,7 @@
 <script src="assets/js/lang.js"></script>
 </head>
 <body class="theme-dark">
-<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;CLANNAD：关于家庭与成长的温柔叙事&quot;, &quot;我常用的网站与工具&quot;, &quot;视频墙 · VideoWall&quot;, &quot;《献给阿尔吉侬的花束》：当智慧从天而降又悄然离去&quot;, &quot;壁纸管理器 · Wallpaper Manager&quot;, &quot;《千与千寻》：长大后才发现这不是童话&quot;]'>
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;次元凸破恋战姬：披着剧情向外衣的萌作，高开低走&quot;, &quot;视频墙 · VideoWall（Android 版）&quot;, &quot;流星世界演绎者：好世界观被商业分割毁了一半&quot;, &quot;视频墙 · VideoWall（macOS 版）&quot;, &quot;osu! 歌曲播放器&quot;, &quot;图书管理&quot;, &quot;壁纸管理器 · Wallpaper Manager&quot;, &quot;番剧管理系统&quot;]'>
   <canvas id="fire-canvas"></canvas>
   <div class="intro-titles" id="intro-titles"></div>
   <div class="intro-name" id="intro-name">oledian</div>
@@ -31,21 +31,55 @@
   <main class="main"><section class="list">
   <h1 class="page-title">作品</h1>
   <p class="page-lead">自己创作的东西，都放在这里。</p>
-  <div class="work-grid"><article class="work-card work-text" style="--cat:#a97b32">
+  <div class="work-grid"><a class="work-card work-cover" href="posts/videowall-android.html" style="--cat:#a97b32">
+  <div class="work-media" style="background-image:url('assets/images/shot-videowall-android.webp')"></div>
+  <div class="work-body">
+    <div class="work-meta"><span class="media-type">Android 应用</span><span class="status-badge">已完成</span><time>2026-12-04</time></div>
+    <h3>视频墙 · VideoWall（Android 版）</h3>
+    <p>手机和平板上的视频墙：多选文件夹、自动轮播、只有一部出声，随手就是一面电视台。</p>
+    
+  </div>
+</a><a class="work-card work-cover" href="posts/videowall.html" style="--cat:#a97b32">
+  <div class="work-media" style="background-image:url('assets/images/shot-videowall-mac.webp')"></div>
   <div class="work-body">
     <div class="work-meta"><span class="media-type">macOS 应用</span><span class="status-badge">已完成</span><time>2026-11-28</time></div>
-    <h3><a href="posts/videowall.html">视频墙 · VideoWall</a></h3>
-    <p>把多部视频同时铺满屏幕，自己掌控一面会动的墙。</p>
+    <h3>视频墙 · VideoWall（macOS 版）</h3>
+    <p>把一堆视频铺成网格同时播放：随机换片、只有一部出声，做一面自己的视频墙。</p>
     
   </div>
-</article><article class="work-card work-text" style="--cat:#a97b32">
+</a><a class="work-card work-cover" href="posts/osu-player.html" style="--cat:#a97b32">
+  <div class="work-media" style="background-image:url('assets/images/shot-osu-player.webp')"></div>
+  <div class="work-body">
+    <div class="work-meta"><span class="media-type">跨平台桌面应用</span><span class="status-badge">已完成</span><time>2026-11-26</time></div>
+    <h3>osu! 歌曲播放器</h3>
+    <p>把下载的 osu! 谱面当成曲库来听——三种视图、桌面逐字歌词、睡眠定时。</p>
+    
+  </div>
+</a><a class="work-card work-cover" href="posts/book-manager.html" style="--cat:#a97b32">
+  <div class="work-media" style="background-image:url('assets/images/shot-book-manager.webp')"></div>
+  <div class="work-body">
+    <div class="work-meta"><span class="media-type">桌面应用</span><span class="status-badge">已完成</span><time>2026-11-26</time></div>
+    <h3>图书管理</h3>
+    <p>九千多本电子书的书架：封面墙、高级搜索、同名去重、标签笔记，点开就能读。</p>
+    
+  </div>
+</a><a class="work-card work-cover" href="posts/wallpaper-manager.html" style="--cat:#a97b32">
+  <div class="work-media" style="background-image:url('assets/images/shot-wallpaper-manager.webp')"></div>
   <div class="work-body">
     <div class="work-meta"><span class="media-type">macOS 应用</span><span class="status-badge">已完成</span><time>2026-11-22</time></div>
-    <h3><a href="posts/wallpaper-manager.html">壁纸管理器 · Wallpaper Manager</a></h3>
-    <p>几千张壁纸和视频，也能管得清清楚楚、翻得飞快。</p>
+    <h3>壁纸管理器 · Wallpaper Manager</h3>
+    <p>几千张壁纸和视频也能管得清楚：导入文件夹、去重、批量改名、一窗多图快速筛选。</p>
     
   </div>
-</article></div>
+</a><a class="work-card work-cover" href="posts/bangumi-manager.html" style="--cat:#a97b32">
+  <div class="work-media" style="background-image:url('assets/images/shot-bangumi-manager.webp')"></div>
+  <div class="work-body">
+    <div class="work-meta"><span class="media-type">桌面应用</span><span class="status-badge">已完成</span><time>2026-11-19</time></div>
+    <h3>番剧管理系统</h3>
+    <p>几千部番剧的海报墙、收藏状态、播放进度、弹幕与字幕，都收在一个本地数据库里。</p>
+    
+  </div>
+</a></div>
 </section></main>
   <footer class="footer">
     <span>oledian 的小站 · 用文字记录，用心生活。</span>

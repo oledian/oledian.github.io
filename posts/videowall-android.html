@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>视频墙 · VideoWall（Android 版） · oledian 的小站</title>
+<meta name="description" content="oledian 的个人站：记录影视小说游戏的感受，发布作品，写下每天的心情">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../feed.xml">
+<script src="../assets/js/lang.js"></script>
+</head>
+<body class="theme-dark">
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;次元凸破恋战姬：披着剧情向外衣的萌作，高开低走&quot;, &quot;视频墙 · VideoWall（Android 版）&quot;, &quot;流星世界演绎者：好世界观被商业分割毁了一半&quot;, &quot;视频墙 · VideoWall（macOS 版）&quot;, &quot;osu! 歌曲播放器&quot;, &quot;图书管理&quot;, &quot;壁纸管理器 · Wallpaper Manager&quot;, &quot;番剧管理系统&quot;]'>
+  <canvas id="fire-canvas"></canvas>
+  <div class="intro-titles" id="intro-titles"></div>
+  <div class="intro-name" id="intro-name">oledian</div>
+  <button id="skip-intro" class="skip-intro">跳过</button>
+</div>
+<div class="site-banner" data-banner="1">
+  <div class="banner-art"></div>
+  <div class="banner-inner">
+    <div class="brand">
+      <a href="../index.html" class="site-name">oledian 的小站</a>
+      <p class="tagline">在看、在玩、在想、在写</p>
+    </div>
+    <nav class="nav"><a href="../index.html">首页</a><a href="../reviews.html">评测</a><a href="../works.html">作品</a><a href="../links.html">推荐</a><a href="../about.html">关于</a><a href="#" class="lang-switch" id="lang-switch" data-lang="zh" title="中文 / English">EN</a></nav>
+  </div>
+</div>
+<div class="wrap">
+  <main class="main"><article class="post">
+  <div class="post-meta">
+    <span class="cat" style="--cat:#a97b32">作品</span><span class="media-type">Android 应用</span><span class="status-badge">已完成</span>
+    <time>2026-12-04</time>
+  </div>
+  <h1 class="post-title">视频墙 · VideoWall（Android 版）</h1>
+  
+  <div class="post-body"><h2 id="_1">这是什么</h2>
+<p>VideoWall（光影墙）的 Android 版是我自己做的移动端版本：把手机或平板里的视频铺成一整面网格墙，同时播放、自动换片，但<strong>只有一部视频出声</strong>。可以当成一块随身的动态壁纸屏，也可以把存了几百个视频的文件夹一眼看全。</p>
+<p><img alt="VideoWall Android 版视频墙界面" src="../assets/images/shot-videowall-android.webp" /></p>
+<h2 id="_2">怎么用</h2>
+<ol>
+<li>打开应用，在左侧选「文件夹」或「歌单」，挑一个装着视频的目录。</li>
+<li>视频自动铺成网格；点右上角「开始轮播」，整墙开始同时播放、按设定间隔换片。</li>
+<li>点任意格子让它成为出声的那一部，控制条会出现在当前播放的卡片上。</li>
+<li>左上角搜索按钮可按文件名找视频；右上角可以在网格 / 列表视图之间切换。</li>
+<li>全屏观看时支持画中画，退到别的应用也能继续看。</li>
+</ol>
+<p><img alt="VideoWall Android 版文件夹视图" src="../assets/images/shot-videowall-android-folders.webp" /></p>
+<h2 id="_3">具体能做什么</h2>
+<ul>
+<li><strong>文件夹视图</strong>：按目录分类浏览，几百个视频也能分组管理，点文件夹就能进入轮播。</li>
+<li><strong>歌单</strong>：把常用的视频挑出来单独成组，不用每次重新翻目录。</li>
+<li><strong>轮播设置</strong>：静音视频数量（3 / 4 / 5 / 6）、切换间隔（15 / 30 / 45 / 60 秒）、有声视频音量、卡片显示大小，都能自己调。</li>
+<li><strong>一个出声</strong>：整墙静音只留一部，轮播时自动随机换台，音量平滑过渡。</li>
+<li><strong>搜索与视图切换</strong>：按文件名快速定位，网格和列表两种看法随手切。</li>
+<li><strong>画中画</strong>：全屏播放时缩小成悬浮窗，边看边干别的。</li>
+</ul>
+<h2 id="_4">一点想法</h2>
+<p>手机屏幕不大，但把十几格视频同时点亮的那一下，比在电脑上还更有"自己的小电视"的感觉。做这版时最花心思的是轮播调度——同时解码太多会烫也会卡，所以把静音格子的换片错开、缩略图缓存起来，才换来现在这样顺滑的效果。</p>
+<p>桌面上的同一套视频墙在 macOS 上也有：<strong><a href="videowall.html">看看 macOS 版 →</a></strong></p></div>
+  
+  <div class="post-tags"><a class="tag" href="../tag-1.html">#工具</a> <a class="tag" href="../tag-10.html">#Android</a> <a class="tag" href="../tag-8.html">#视频</a> <a class="tag" href="../tag-2.html">#壁纸</a> <a class="tag" href="../tag-0.html">#AI生成</a></div>
+  <div class="post-nav"><a href="../index.html">← 返回首页</a></div>
+</article></main>
+  <footer class="footer">
+    <span>oledian 的小站 · 用文字记录，用心生活。</span>
+    <span class="footer-meta">© 2026 oledian · <a href="../feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>window.__siteLang="zh";</script>
+<script src="../assets/js/fire.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

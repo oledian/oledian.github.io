@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>osu! 歌曲播放器 · oledian 的小站</title>
+<meta name="description" content="oledian 的个人站：记录影视小说游戏的感受，发布作品，写下每天的心情">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../feed.xml">
+<script src="../assets/js/lang.js"></script>
+</head>
+<body class="theme-dark">
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;次元凸破恋战姬：披着剧情向外衣的萌作，高开低走&quot;, &quot;视频墙 · VideoWall（Android 版）&quot;, &quot;流星世界演绎者：好世界观被商业分割毁了一半&quot;, &quot;视频墙 · VideoWall（macOS 版）&quot;, &quot;osu! 歌曲播放器&quot;, &quot;图书管理&quot;, &quot;壁纸管理器 · Wallpaper Manager&quot;, &quot;番剧管理系统&quot;]'>
+  <canvas id="fire-canvas"></canvas>
+  <div class="intro-titles" id="intro-titles"></div>
+  <div class="intro-name" id="intro-name">oledian</div>
+  <button id="skip-intro" class="skip-intro">跳过</button>
+</div>
+<div class="site-banner" data-banner="1">
+  <div class="banner-art"></div>
+  <div class="banner-inner">
+    <div class="brand">
+      <a href="../index.html" class="site-name">oledian 的小站</a>
+      <p class="tagline">在看、在玩、在想、在写</p>
+    </div>
+    <nav class="nav"><a href="../index.html">首页</a><a href="../reviews.html">评测</a><a href="../works.html">作品</a><a href="../links.html">推荐</a><a href="../about.html">关于</a><a href="#" class="lang-switch" id="lang-switch" data-lang="zh" title="中文 / English">EN</a></nav>
+  </div>
+</div>
+<div class="wrap">
+  <main class="main"><article class="post">
+  <div class="post-meta">
+    <span class="cat" style="--cat:#a97b32">作品</span><span class="media-type">跨平台桌面应用</span><span class="status-badge">已完成</span>
+    <time>2026-11-26</time>
+  </div>
+  <h1 class="post-title">osu! 歌曲播放器</h1>
+  
+  <div class="post-body"><h2 id="_1">这是什么</h2>
+<p>这是我做的一个音乐播放器。玩 osu! 攒下来的谱面文件夹，里面其实躺着不少好音乐——我把它当成一个本地曲库来听：选一个文件夹，自动读出谱面里的标题、作者、难度和背景图，像普通音乐播放器一样播放，不用打开游戏。</p>
+<p><img alt="osu! 歌曲播放器界面" src="../assets/images/shot-osu-player.webp" /></p>
+<h2 id="_2">怎么用</h2>
+<ol>
+<li>打开应用，点右下角的文件夹按钮选择曲库目录。</li>
+<li>弹出两种方式：<strong>只扫描文件夹</strong>（推荐，每个子文件夹当一首歌，不动 <code>.osz</code> 压缩包）或<strong>自动解压 osz 再扫描</strong>（解压后删掉原压缩包，有进度提示和路径穿越防护）。方式会被记住。</li>
+<li>选好后自动读取谱面元数据与背景壁纸，三种视图随便切：列表、封面网格、滑动专辑。</li>
+<li>点一首歌开始播放；底部迷你播放器控制播放/暂停、切歌、进度、音量。全屏播放器里还能设循环模式和睡眠定时。</li>
+<li>想要歌词就点顶栏的歌词图标打开桌面悬浮窗；没有歌词时可在歌词页搜索（网易云 → LRCLIB），找到后存到本机。</li>
+</ol>
+<p><strong>播放模式</strong>：循环和随机合为一个按钮，依次切换「顺序 → 列表循环 → 单曲循环 → 随机」；切随机会打乱队列，切回顺序恢复原顺序，当前曲目不变。
+<strong>睡眠定时</strong>：全屏播放页右上角「定时」，15/30/45/60/90 分钟后自动暂停，按钮实时显示剩余时间。</p>
+<h2 id="_3">具体能做什么</h2>
+<ul>
+<li><strong>两种导入</strong>：只扫文件夹，或解压 <code>.osz</code> 后扫描；扫到的是每首歌的谱面文件夹，自动按文件夹分组为曲包。</li>
+<li><strong>显示壁纸</strong>：解析谱面 <code>[Events]</code> 里的背景图，作为封面和全屏播放器的模糊背景。</li>
+<li><strong>解析元数据</strong>：标题、艺术家（优先 Unicode 字段）、创作者、难度名、游戏模式、OD、AR 都读得出来。</li>
+<li><strong>三种视图</strong>：列表视图、封面网格（悬停试听）、滑动专辑（3D 卡片轮播 + 视差背景 + 纵深光效，隐藏顶栏更沉浸）。</li>
+<li><strong>桌面歌词</strong>：独立悬浮窗逐字覆盖点亮，像跟着唱；粉金/酷黑/霓虹青等配色可选，也能自定义颜色，文字按 Retina 缩放渲染。</li>
+<li><strong>歌词搜索与缓存</strong>：手动输入歌名/作者联网找歌词，找到后保存到本机；切歌会立刻清空上一首歌词，避免串台。</li>
+<li><strong>播放列表</strong>：点歌时的队列就是当时屏幕上显示的曲包——比如先搜索某个艺术家再点歌，就只播放这位艺术家的歌。</li>
+<li><strong>切歌跟随</strong>：全屏里切歌后回主界面，会自动滚动定位到当前曲目，三种视图都支持。</li>
+<li><strong>跨平台</strong>：macOS / Windows / Linux 桌面端为主，也提供 Android APK；桌面歌词在 macOS 和 Android 上都能用。</li>
+</ul>
+<h2 id="_4">一点想法</h2>
+<p>做它是因为不想为了听几首曲子专门开游戏。谱面文件本身就是现成的音乐库——有标题、有封面、有难度，只差一个播放器把它读出来。现在听歌的时候，桌面还会跟着歌词一字一字亮起来，挺奢侈的。</p></div>
+  
+  <div class="post-tags"><a class="tag" href="../tag-1.html">#工具</a> <a class="tag" href="../tag-11.html">#osu</a> <a class="tag" href="../tag-21.html">#音乐</a> <a class="tag" href="../tag-17.html">#歌词</a> <a class="tag" href="../tag-0.html">#AI生成</a></div>
+  <div class="post-nav"><a href="../index.html">← 返回首页</a></div>
+</article></main>
+  <footer class="footer">
+    <span>oledian 的小站 · 用文字记录，用心生活。</span>
+    <span class="footer-meta">© 2026 oledian · <a href="../feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>window.__siteLang="zh";</script>
+<script src="../assets/js/fire.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>视频墙 · VideoWall · oledian 的小站</title>
+<title>视频墙 · VideoWall（macOS 版） · oledian 的小站</title>
 <meta name="description" content="oledian 的个人站：记录影视小说游戏的感受，发布作品，写下每天的心情">
 <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 <link rel="stylesheet" href="../assets/css/style.css">
@@ -11,7 +11,7 @@
 <script src="../assets/js/lang.js"></script>
 </head>
 <body class="theme-dark">
-<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;CLANNAD：关于家庭与成长的温柔叙事&quot;, &quot;我常用的网站与工具&quot;, &quot;视频墙 · VideoWall&quot;, &quot;《献给阿尔吉侬的花束》：当智慧从天而降又悄然离去&quot;, &quot;壁纸管理器 · Wallpaper Manager&quot;, &quot;《千与千寻》：长大后才发现这不是童话&quot;]'>
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;次元凸破恋战姬：披着剧情向外衣的萌作，高开低走&quot;, &quot;视频墙 · VideoWall（Android 版）&quot;, &quot;流星世界演绎者：好世界观被商业分割毁了一半&quot;, &quot;视频墙 · VideoWall（macOS 版）&quot;, &quot;osu! 歌曲播放器&quot;, &quot;图书管理&quot;, &quot;壁纸管理器 · Wallpaper Manager&quot;, &quot;番剧管理系统&quot;]'>
   <canvas id="fire-canvas"></canvas>
   <div class="intro-titles" id="intro-titles"></div>
   <div class="intro-name" id="intro-name">oledian</div>
@@ -33,27 +33,37 @@
     <span class="cat" style="--cat:#a97b32">作品</span><span class="media-type">macOS 应用</span><span class="status-badge">已完成</span>
     <time>2026-11-28</time>
   </div>
-  <h1 class="post-title">视频墙 · VideoWall</h1>
+  <h1 class="post-title">视频墙 · VideoWall（macOS 版）</h1>
   
-  <div class="post-body"><h2 id="_1">一面会动的墙</h2>
-<p>有时候就想让屏幕热闹一点——不是单个视频，而是一整面墙同时播放很多部片子。VideoWall 就是这个念头做出来的 macOS 应用：把一堆视频铺成网格，一起放、一起换，安静地待在桌面守着你。</p>
-<p><img alt="VideoWall 视频墙界面" src="../assets/images/shot-videowall.webp" /></p>
-<h2 id="_2">它能做什么</h2>
+  <div class="post-body"><h2 id="_1">这是什么</h2>
+<p>VideoWall（流影）是我自己写的一个 macOS 应用：把收集的视频铺成一整面网格墙，所有格子同时播放、画面不断更换，但<strong>只有一部视频出声</strong>。可以把它挂在屏幕上当动态背景，或者一眼看全自己存了哪些片子——像一面自己掌控的电视台墙。</p>
+<p><img alt="VideoWall macOS 版视频墙界面" src="../assets/images/shot-videowall-mac.webp" /></p>
+<h2 id="_2">怎么用</h2>
+<ol>
+<li>打开应用，导入一个装着视频的文件夹（支持子文件夹和文件夹树筛选）。</li>
+<li>视频自动铺成网格开始播放，默认随机排序，每次载入都是新的一批。</li>
+<li>整墙默认静音，只挑一部出声。按 <code>N</code> 换下一部出声的，按 <code>M</code> 整墙静音。</li>
+<li>每分钟自动更换没在出声的格子；想立刻换就点「换一批」。</li>
+<li>双击任意格子，打开独立播放窗口全屏观看。</li>
+</ol>
+<p><strong>墙上常用键</strong>：<code>Cmd + F</code> 按文件名搜索 · <code>N</code> 下一部出声 · <code>M</code> 全静音 · <code>?</code> 快捷键速查 · 双击格子打开播放器</p>
+<p><strong>播放器里</strong>：<code>空格</code> 播放/暂停 · <code>←/→</code> 快退/快进 5 秒 · <code>↑/↓</code> 音量 ±5% · <code>F</code> 全屏 · <code>L</code> 播完行为（循环/随机/单次）· <code>R</code> 随机换一部 · <code>P</code> 画中画 · <code>Esc</code> 退出</p>
+<h2 id="_3">具体能做什么</h2>
 <ul>
-<li><strong>多视频同屏</strong>：网格布局铺满窗口，每格独立播放，缩放窗口自动重排。</li>
-<li><strong>随机换片</strong>：每分钟自动把没在出声的格子换成新视频，墙一直是新的；也可以手动「换一批」只换一个格子。</li>
-<li><strong>一个出声</strong>：整墙默认静音，只挑一部播放声音，随时 <code>N</code> 切下一部、<code>M</code> 整墙静音。</li>
-<li><strong>子文件夹树</strong>：按目录分层勾选，深层文件夹也不卡顿；支持搜索文件名快速定位。</li>
-<li><strong>双击全屏</strong>：任意格子双击放大成独立播放窗口，控制条只在鼠标活动时浮现，沉浸感不被打扰。</li>
-<li><strong>常驻状态</strong>：底部实时显示当前播放、音量、健康状态；<code>?</code> 随时呼出快捷键速查。</li>
+<li><strong>多视频同屏</strong>：网格铺满窗口，每格独立播放，缩放窗口自动重排。</li>
+<li><strong>自动换片</strong>：每分钟把没在出声的格子换成新视频；切台时音量从 0 平滑升起，不会爆音。</li>
+<li><strong>一个出声</strong>：整墙静音只留一部，随时用 <code>N</code> / <code>M</code> 切换。</li>
+<li><strong>文件夹树 + 搜索</strong>：按目录分层勾选，深层文件夹也不卡；<code>Cmd + F</code> 按文件名快速定位。</li>
+<li><strong>独立播放器</strong>：双击全屏观看，控制条只在鼠标活动时浮现；可设循环 / 随机连播 / 单次，支持画中画。</li>
+<li><strong>常驻状态栏</strong>：底部实时显示当前播放、音量与健康状态。</li>
 </ul>
-<h2 id="_3">技术上的一点讲究</h2>
-<p>SwiftUI + AVFoundation 写的原生应用，解码部分内嵌了 libVLC，所以 mkv / avi / webm 这些格式也能直接播。为了不让十几个视频同时解码把机器拖垮，做了不少取舍：后台 seek 用代际检查避免悬空指针，滚动时暂停解码，缩略图走缓存……都是被真实卡顿逼出来的经验。</p>
-<p>也做了安卓版（<code>VideoWall-android.apk</code>），同一套思路搬到手机上。</p>
-<h2 id="_4">一些感受</h2>
-<p>做这东西最大的乐趣，是把一堆视频摆满屏幕、随机播放的那一刻——像开了一面自己的电视台。它不解决什么正经问题，但看着就开心，这就够了。</p></div>
+<h2 id="_4">技术上的一点讲究</h2>
+<p>十几个视频同时解码很容易把机器拖垮，所以做了不少取舍：后台 seek 加代际检查避免悬空指针、滚动时暂停解码、缩略图走缓存、切台时音量 0.3 秒渐入、全屏时避开 layer-backed 视图导致的黑屏……都是被真实卡顿逼出来的经验。播放内核直接嵌了 libVLC，冷门格式也能播。</p>
+<h2 id="_5">一点想法</h2>
+<p>做这东西最大的乐趣，是把一堆视频摆满屏幕、随机播放的那一刻——像开了一面自己的电视台。它不解决什么正经问题，但看着就开心，这就够了。</p>
+<p>同一套视频墙我也做了 Android 版，手机和平板上用起来更顺手：<strong><a href="videowall-android.html">看看 Android 版 →</a></strong></p></div>
   
-  <div class="post-tags"><a class="tag" href="../tag-0.html">#工具</a> <a class="tag" href="../tag-1.html">#macOS</a> <a class="tag" href="../tag-16.html">#视频</a> <a class="tag" href="../tag-2.html">#壁纸</a></div>
+  <div class="post-tags"><a class="tag" href="../tag-1.html">#工具</a> <a class="tag" href="../tag-5.html">#macOS</a> <a class="tag" href="../tag-8.html">#视频</a> <a class="tag" href="../tag-2.html">#壁纸</a> <a class="tag" href="../tag-0.html">#AI生成</a></div>
   <div class="post-nav"><a href="../index.html">← 返回首页</a></div>
 </article></main>
   <footer class="footer">

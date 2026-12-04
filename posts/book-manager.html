@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>图书管理 · oledian 的小站</title>
+<meta name="description" content="oledian 的个人站：记录影视小说游戏的感受，发布作品，写下每天的心情">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../feed.xml">
+<script src="../assets/js/lang.js"></script>
+</head>
+<body class="theme-dark">
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;次元凸破恋战姬：披着剧情向外衣的萌作，高开低走&quot;, &quot;视频墙 · VideoWall（Android 版）&quot;, &quot;流星世界演绎者：好世界观被商业分割毁了一半&quot;, &quot;视频墙 · VideoWall（macOS 版）&quot;, &quot;osu! 歌曲播放器&quot;, &quot;图书管理&quot;, &quot;壁纸管理器 · Wallpaper Manager&quot;, &quot;番剧管理系统&quot;]'>
+  <canvas id="fire-canvas"></canvas>
+  <div class="intro-titles" id="intro-titles"></div>
+  <div class="intro-name" id="intro-name">oledian</div>
+  <button id="skip-intro" class="skip-intro">跳过</button>
+</div>
+<div class="site-banner" data-banner="1">
+  <div class="banner-art"></div>
+  <div class="banner-inner">
+    <div class="brand">
+      <a href="../index.html" class="site-name">oledian 的小站</a>
+      <p class="tagline">在看、在玩、在想、在写</p>
+    </div>
+    <nav class="nav"><a href="../index.html">首页</a><a href="../reviews.html">评测</a><a href="../works.html">作品</a><a href="../links.html">推荐</a><a href="../about.html">关于</a><a href="#" class="lang-switch" id="lang-switch" data-lang="zh" title="中文 / English">EN</a></nav>
+  </div>
+</div>
+<div class="wrap">
+  <main class="main"><article class="post">
+  <div class="post-meta">
+    <span class="cat" style="--cat:#a97b32">作品</span><span class="media-type">桌面应用</span><span class="status-badge">已完成</span>
+    <time>2026-11-26</time>
+  </div>
+  <h1 class="post-title">图书管理</h1>
+  
+  <div class="post-body"><h2 id="_1">这是什么</h2>
+<p>电子书下多了，文件名乱、格式混杂、想找的那本翻不到——图书管理是我给自己做的一个书架应用：把散落的 EPUB、PDF 收进一个带封面的书架，按书名/作者/路径搜索，打标签、写笔记，点开就直接读。</p>
+<p><img alt="图书管理界面" src="../assets/images/shot-book-manager.webp" /></p>
+<h2 id="_2">怎么用</h2>
+<ol>
+<li>打开 <code>/Applications/图书管理.app</code>，主界面是封面网格（截图里是 9571 本），每本书显示封面、书名、格式和文件大小。</li>
+<li>顶部搜索框可按书名、作者或路径过滤；需要更精确的筛选就点「高级搜索」。</li>
+<li>点「文件夹」指定书库目录，应用会自动扫描并建立索引；书多了或改过文件后点「重建索引」刷新。</li>
+<li>重复的书点「去重」（同名电子书去重），不需要的封面可以在设置里换成「全黑封面」。</li>
+<li>看书时点开任意一本进入阅读器；读到哪儿、笔记和书签都会记下来。想归类就加标签，在设置里可以新建或删除标签。</li>
+</ol>
+<p><strong>小提示</strong>：右上角「设置」里可以调整书架外观、标签和索引行为；「重建索引」只在书目变动后需要手动跑。</p>
+<h2 id="_3">具体能做什么</h2>
+<ul>
+<li><strong>封面书架</strong>：自动抓取/生成封面，网格展示书名、格式（EPUB / PDF）和大小，一眼就能认出书。</li>
+<li><strong>搜索</strong>：按书名、作者、路径快速过滤，另有高级搜索做更细的筛选。</li>
+<li><strong>去重与索引</strong>：同名电子书一键去重；重建索引同步文件夹里的变动，扫描结果缓存下来加快下次打开。</li>
+<li><strong>阅读器</strong>：内置阅读界面，支持 EPUB 和 PDF，记录阅读进度。</li>
+<li><strong>笔记与书签</strong>：给书加笔记、 bookmark，读到哪儿都能接上。</li>
+<li><strong>标签管理</strong>：新建、删除标签给书分类，方便按主题整理书架。</li>
+<li><strong>全黑封面</strong>：没有封面或不想显示封面时，可切换成统一的黑色封面保持书架整齐。</li>
+<li><strong>本地运行</strong>：书库数据存在本机，不上传任何内容。</li>
+</ul>
+<h2 id="_4">一点想法</h2>
+<p>买书和看书之间，差的正是一个顺手的书架。这个应用没什么花哨的东西，就是把「书在哪里、读到哪儿、我想记什么」这三件事收在一处——点开封面接着读，合上书签留着下次。</p></div>
+  
+  <div class="post-tags"><a class="tag" href="../tag-1.html">#工具</a> <a class="tag" href="../tag-12.html">#图书</a> <a class="tag" href="../tag-20.html">#阅读</a> <a class="tag" href="../tag-3.html">#效率</a> <a class="tag" href="../tag-0.html">#AI生成</a></div>
+  <div class="post-nav"><a href="../index.html">← 返回首页</a></div>
+</article></main>
+  <footer class="footer">
+    <span>oledian 的小站 · 用文字记录，用心生活。</span>
+    <span class="footer-meta">© 2026 oledian · <a href="../feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>window.__siteLang="zh";</script>
+<script src="../assets/js/fire.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

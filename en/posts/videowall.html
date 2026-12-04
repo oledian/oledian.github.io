@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VideoWall: A Wall That Moves · oledian's Site</title>
+<title>VideoWall (macOS): Your Own Video Wall · oledian's Site</title>
 <meta name="description" content="oledian's personal site: thoughts on games, books and films, personal projects, and daily notes">
 <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 <link rel="stylesheet" href="../../assets/css/style.css">
@@ -11,7 +11,7 @@
 <script src="../../assets/js/lang.js"></script>
 </head>
 <body class="theme-dark">
-<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;CLANNAD: A Tender Story of Family and Growing Up&quot;, &quot;Websites and Tools I Use Often&quot;, &quot;VideoWall: A Wall That Moves&quot;, &quot;Flowers for Algernon: When Intelligence Descends, Then Quietly Leaves&quot;, &quot;Wallpaper Manager: Order for Thousands of Wallpapers&quot;, &quot;Spirited Away: Only As an Adult Do You Realize It Isn't a Fairy Tale&quot;]'>
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;Dimension Totsu Lovers!!: A Bishoujo Game Disguised as a Story-driven One&quot;, &quot;VideoWall (Android): Your Pocket Video Wall&quot;, &quot;Ryuusei World Actor: A Great World Cut Short by Commercial Splitting&quot;, &quot;VideoWall (macOS): Your Own Video Wall&quot;, &quot;osu! Music Player: Listen to Your Beatmaps&quot;, &quot;Book Manager: A Bookshelf for Thousands of Ebooks&quot;, &quot;Wallpaper Manager: Taming Thousands of Wallpapers&quot;, &quot;Bangumi Manager: A Local Anime Library&quot;]'>
   <canvas id="fire-canvas"></canvas>
   <div class="intro-titles" id="intro-titles"></div>
   <div class="intro-name" id="intro-name">oledian</div>
@@ -33,27 +33,37 @@
     <span class="cat" style="--cat:#a97b32">Works</span><span class="media-type">macOS App</span><span class="status-badge">Completed</span>
     <time>2026-11-28</time>
   </div>
-  <h1 class="post-title">VideoWall: A Wall That Moves</h1>
+  <h1 class="post-title">VideoWall (macOS): Your Own Video Wall</h1>
   
-  <div class="post-body"><h2 id="a-wall-that-moves">A wall that moves</h2>
-<p>Sometimes you just want the screen to feel alive — not one video, but a whole wall of them playing together. That's the idea behind VideoWall, a macOS app I made: lay a pile of videos out in a grid, let them all play and shuffle, and keep a quiet, moving wall on your desktop.</p>
-<p><img alt="VideoWall interface" src="../assets/images/shot-videowall.webp" /></p>
-<h2 id="what-it-does">What it does</h2>
+  <div class="post-body"><h2 id="what-it-is">What it is</h2>
+<p>VideoWall ("流影" / Liuying) is a macOS app I built: it tiles a video collection into a full grid, with every cell playing at once and refreshing over time — but <strong>only one video has sound</strong>. Think of it as a TV wall you control: a living background for your screen, or a quick way to see everything you've collected at a glance.</p>
+<p><img alt="VideoWall macOS interface" src="../../assets/images/shot-videowall-mac.webp" /></p>
+<h2 id="how-to-use-it">How to use it</h2>
+<ol>
+<li>Open the app and import a folder of videos (subfolders and folder-tree filtering included).</li>
+<li>Videos fill the grid and start playing automatically, shuffled — every load looks different.</li>
+<li>The wall is muted except for one video. Press <code>N</code> for the next one with sound, <code>M</code> to mute everything.</li>
+<li>Silent cells are refreshed every minute; use "Shuffle" to swap one right away.</li>
+<li>Double-click any cell to open a dedicated player and go fullscreen.</li>
+</ol>
+<p><strong>On the wall</strong>: <code>Cmd + F</code> search by filename · <code>N</code> next audio track · <code>M</code> mute all · <code>?</code> shortcut cheat sheet · double-click a cell for the player</p>
+<p><strong>In the player</strong>: <code>Space</code> play/pause · <code>←/→</code> seek 5s · <code>↑/↓</code> volume ±5% · <code>F</code> fullscreen · <code>L</code> loop/shuffle/once · <code>R</code> random next · <code>P</code> picture-in-picture · <code>Esc</code> exit</p>
+<h2 id="what-it-can-do">What it can do</h2>
 <ul>
 <li><strong>Many videos at once</strong>: a grid fills the window, each cell plays independently, and resizing reflows the layout.</li>
-<li><strong>Automatic shuffling</strong>: every minute the silent cells swap in fresh videos, so the wall keeps changing; or hit "shuffle" to swap just one cell.</li>
-<li><strong>One voice</strong>: the whole wall is muted by default and only one video plays sound — press <code>N</code> for the next, <code>M</code> to mute everything.</li>
-<li><strong>Folder tree</strong>: pick videos by subfolder, deep trees stay fast, and a filename search gets you to anything quickly.</li>
-<li><strong>Double-click to fullscreen</strong>: any cell opens in its own player window; the control bar appears only when you move the mouse, so nothing breaks the immersion.</li>
-<li><strong>Live status</strong>: the bottom bar shows what's playing, volume and health; press <code>?</code> for the shortcut cheat sheet.</li>
+<li><strong>Automatic shuffling</strong>: silent cells are replaced with fresh videos every minute; switching audio fades volume in over 0.3s to avoid pops.</li>
+<li><strong>One voice</strong>: the whole wall is muted by default and only one video plays sound — <code>N</code> / <code>M</code> to switch.</li>
+<li><strong>Folder tree + search</strong>: pick videos by subfolder, deep trees stay fast, and <code>Cmd + F</code> jumps to any filename.</li>
+<li><strong>Dedicated player</strong>: double-click any cell for a fullscreen window; the control bar appears only when the mouse moves. Supports loop / auto-random / play-once and picture-in-picture.</li>
+<li><strong>Live status bar</strong>: the bottom bar shows what's playing, volume and health.</li>
 </ul>
-<h2 id="a-few-technical-notes">A few technical notes</h2>
-<p>It's a native app written in SwiftUI + AVFoundation, with libVLC embedded for decoding, so mkv / avi / webm all play directly. Keeping a dozen videos from freezing the machine took some care: generation checks on background seeks to avoid dangling pointers, pausing decode while scrolling, cached thumbnails — all lessons forced by real stutters.</p>
-<p>There's an Android build too (<code>VideoWall-android.apk</code>), the same idea moved to a phone.</p>
+<h2 id="technical-notes">Technical notes</h2>
+<p>Keeping a dozen videos from freezing the machine took some care: generation checks on background seeks to avoid dangling pointers, pausing decode while scrolling, cached thumbnails, a 0.3s volume fade when changing audio, and avoiding layer-backed views that turn fullscreen black — all lessons forced by real stutters. libVLC is embedded directly so even uncommon formats play.</p>
 <h2 id="how-it-feels">How it feels</h2>
-<p>The best part is the moment you fill the screen with random videos and just watch it — like opening your own little TV station. It solves no serious problem. It just makes me happy to look at, and that's enough.</p></div>
+<p>The best part is the moment you fill the screen with random videos and just watch it — like opening your own little TV station. It solves no serious problem. It just makes me happy to look at, and that's enough.</p>
+<p>There's also an Android build of the same video wall: <strong><a href="videowall-android.html">See the Android version →</a></strong></p></div>
   
-  <div class="post-tags"><a class="tag" href="../tag-0.html">#Tool</a> <a class="tag" href="../tag-3.html">#macOS</a> <a class="tag" href="../tag-6.html">#Video</a> <a class="tag" href="../tag-1.html">#Wallpaper</a></div>
+  <div class="post-tags"><a class="tag" href="../tag-1.html">#Tool</a> <a class="tag" href="../tag-7.html">#macOS</a> <a class="tag" href="../tag-5.html">#Video</a> <a class="tag" href="../tag-3.html">#Wallpaper</a> <a class="tag" href="../tag-0.html">#AI Generated</a></div>
   <div class="post-nav"><a href="../index.html">← Back to home</a></div>
 </article></main>
   <footer class="footer">
