@@ -495,6 +495,9 @@
 
   // 本次会话已播过：静默跳过，不播动画、不点火，直接显示内容
   function skipSilently() {
+    // ?skip=1 静默跳过后也标记为已播：否则从预览页点进下一页时动画会重播，
+    // 深色遮罩会盖住内容，看起来像页面打不开。
+    markIntroPlayed();
     switchToLight();
     overlay.style.display = "none";
     document.body.classList.remove("intro-active");
