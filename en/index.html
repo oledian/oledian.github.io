@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>oledian's Site · oledian's Site</title>
+<meta name="description" content="oledian's personal site: thoughts on games, books and films, personal projects, and daily notes">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../feed.xml">
+<script src="../assets/js/lang.js"></script>
+</head>
+<body class="theme-dark">
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;CLANNAD: A Tender Story of Family and Growing Up&quot;, &quot;Websites and Tools I Use Often&quot;, &quot;Flowers for Algernon: When Intelligence Descends, Then Quietly Leaves&quot;, &quot;Focus Reader · Immersive Reading&quot;, &quot;I Built a Little Reading Tool&quot;, &quot;Spirited Away: Only As an Adult Do You Realize It Isn't a Fairy Tale&quot;, &quot;A Photo Series About the City&quot;]'>
+  <canvas id="fire-canvas"></canvas>
+  <div class="intro-titles" id="intro-titles"></div>
+  <div class="intro-name" id="intro-name">oledian</div>
+  <button id="skip-intro" class="skip-intro">Skip</button>
+</div>
+<div class="site-banner" data-banner="1">
+  <div class="banner-art"></div>
+  <div class="banner-inner">
+    <div class="brand">
+      <a href="index.html" class="site-name">oledian's Site</a>
+      <p class="tagline">Watching · Playing · Thinking · Writing</p>
+    </div>
+    <nav class="nav"><a href="index.html" class="active">Home</a><a href="reviews.html">Reviews</a><a href="works.html">Works</a><a href="links.html">Links</a><a href="about.html">About</a><a href="#" class="lang-switch" id="lang-switch" data-lang="en" title="中文 / English">中文</a></nav>
+  </div>
+</div>
+<div class="wrap">
+  <main class="main"><section class="featured" id="featured" data-slides='[{"title": "CLANNAD: A Tender Story of Family and Growing Up", "url": "posts/review-clannad.html", "cat": "Reviews", "date": "2026-12-02", "desc": "After finishing it I sat in silence for a long while. This might just be the peak of galgames for me.", "img": "../assets/images/cover-lantern.webp"}, {"title": "Websites and Tools I Use Often", "url": "posts/links-collection.html", "cat": "Links", "date": "2026-12-01", "desc": "A few websites I find really useful, shared with you.", "img": "../assets/images/cover-campfire.webp"}, {"title": "Flowers for Algernon: When Intelligence Descends, Then Quietly Leaves", "url": "posts/review-novel.html", "cat": "Reviews", "date": "2026-11-25", "desc": "A novel that makes you close the book late at night and just stare into space.", "img": "../assets/images/cover-sunset.webp"}, {"title": "Focus Reader · Immersive Reading", "url": "posts/works-reader.html", "cat": "Works", "date": "2026-11-20", "desc": "Highlights your current line to help you finish a long article with focus.", "img": "../assets/images/cover-kimono.webp"}, {"title": "I Built a Little Reading Tool", "url": "posts/my-first-project.html", "cat": "Works", "date": "2026-11-20", "desc": "To solve my own problem with reading long articles, I built a small tool.", "img": "../assets/images/cover-pink.webp"}]'>
+  <a class="featured-main" id="featured-main" href="posts/review-clannad.html">
+    <div class="featured-art" id="featured-art" style="background-image:url('../assets/images/cover-lantern.webp')"></div>
+    <div class="featured-copy">
+      <div class="featured-topline"><span class="featured-badge">✦ Featured</span><span class="featured-index" id="featured-index">01 / 05</span></div>
+      <span class="featured-cat" id="featured-cat">Reviews · 2026-12-02</span>
+      <h2 id="featured-title">CLANNAD: A Tender Story of Family and Growing Up</h2>
+      <p id="featured-desc">After finishing it I sat in silence for a long while. This might just be the peak of galgames for me.</p>
+      <span class="featured-go">Come and read →</span>
+    </div>
+    <div class="featured-progress"><span id="featured-progress-bar"></span></div>
+  </a>
+  <div class="featured-side">
+    <div class="featured-side-head">Featured list <span>Click to switch · Auto rotate</span></div>
+    <div class="ft-tabs"><button class="ft-tab active" data-i="0" type="button"><span class="ft-num">01</span><span class="ft-tab-body"><span class="ft-tab-cat" style="color:#c4652f">Reviews</span><span class="ft-tab-title">CLANNAD: A Tender Story of Family and Growing Up</span></span></button><button class="ft-tab" data-i="1" type="button"><span class="ft-num">02</span><span class="ft-tab-body"><span class="ft-tab-cat" style="color:#a96542">Links</span><span class="ft-tab-title">Websites and Tools I Use Often</span></span></button><button class="ft-tab" data-i="2" type="button"><span class="ft-num">03</span><span class="ft-tab-body"><span class="ft-tab-cat" style="color:#c4652f">Reviews</span><span class="ft-tab-title">Flowers for Algernon: When Intelligence Descends, Then Quietly Leaves</span></span></button><button class="ft-tab" data-i="3" type="button"><span class="ft-num">04</span><span class="ft-tab-body"><span class="ft-tab-cat" style="color:#a97b32">Works</span><span class="ft-tab-title">Focus Reader · Immersive Reading</span></span></button><button class="ft-tab" data-i="4" type="button"><span class="ft-num">05</span><span class="ft-tab-body"><span class="ft-tab-cat" style="color:#a97b32">Works</span><span class="ft-tab-title">I Built a Little Reading Tool</span></span></button></div>
+  </div>
+</section>
+<section class="archive" id="archive">
+  <div class="archive-head"><h2>All posts</h2><span class="archive-hint">Filter by category · Click a card to read</span></div>
+  <div class="filter-chips"><button class="filter-chip active" data-cat="all" type="button">All <span>7</span></button><button class="filter-chip" data-cat="评测" type="button"><i class="chip-dot" style="background:#c4652f"></i>Reviews <span>3</span></button><button class="filter-chip" data-cat="作品" type="button"><i class="chip-dot" style="background:#a97b32"></i>Works <span>3</span></button><button class="filter-chip" data-cat="推荐" type="button"><i class="chip-dot" style="background:#a96542"></i>Links <span>1</span></button></div>
+  <div class="card-grid" id="archive-grid"><a class="card card-cover" href="posts/review-clannad.html" data-cat="评测" style="--cat:#c4652f">
+  <div class="card-media" style="background-image:url('../assets/images/cover-kimono.webp')"><span class="card-badge">Game · ★ 9.5</span></div>
+  <div class="card-body">
+    <div class="card-top"><span class="card-cat">Reviews</span><time>2026-12-02</time></div>
+    <h3 class="card-title">CLANNAD: A Tender Story of Family and Growing Up</h3>
+    <p class="card-desc">After finishing it I sat in silence for a long while. This might just be the peak of galgames for me.</p>
+    <span class="card-more">Read more →</span>
+  </div>
+</a><a class="card card-cover" href="posts/links-collection.html" data-cat="推荐" style="--cat:#a96542">
+  <div class="card-media" style="background-image:url('../assets/images/cover-pink.webp')"><span class="card-badge card-badge-cat">Links</span></div>
+  <div class="card-body">
+    <div class="card-top"><span class="card-cat">Links</span><time>2026-12-01</time></div>
+    <h3 class="card-title">Websites and Tools I Use Often</h3>
+    <p class="card-desc">A few websites I find really useful, shared with you.</p>
+    <span class="card-more">Read more →</span>
+  </div>
+</a><a class="card card-cover" href="posts/review-novel.html" data-cat="评测" style="--cat:#c4652f">
+  <div class="card-media" style="background-image:url('../assets/images/cover-fire.webp')"><span class="card-badge">Novel · ★ 9</span></div>
+  <div class="card-body">
+    <div class="card-top"><span class="card-cat">Reviews</span><time>2026-11-25</time></div>
+    <h3 class="card-title">Flowers for Algernon: When Intelligence Descends, Then Quietly Leaves</h3>
+    <p class="card-desc">A novel that makes you close the book late at night and just stare into space.</p>
+    <span class="card-more">Read more →</span>
+  </div>
+</a><a class="card card-cover" href="posts/works-reader.html" data-cat="作品" style="--cat:#a97b32">
+  <div class="card-media" style="background-image:url('../assets/images/cover-lantern.webp')"><span class="card-badge card-badge-cat">Works</span></div>
+  <div class="card-body">
+    <div class="card-top"><span class="card-cat">Works</span><time>2026-11-20</time></div>
+    <h3 class="card-title">Focus Reader · Immersive Reading</h3>
+    <p class="card-desc">Highlights your current line to help you finish a long article with focus.</p>
+    <span class="card-more">Read more →</span>
+  </div>
+</a><a class="card card-cover" href="posts/my-first-project.html" data-cat="作品" style="--cat:#a97b32">
+  <div class="card-media" style="background-image:url('../assets/images/cover-campfire.webp')"><span class="card-badge card-badge-cat">Works</span></div>
+  <div class="card-body">
+    <div class="card-top"><span class="card-cat">Works</span><time>2026-11-20</time></div>
+    <h3 class="card-title">I Built a Little Reading Tool</h3>
+    <p class="card-desc">To solve my own problem with reading long articles, I built a small tool.</p>
+    <span class="card-more">Read more →</span>
+  </div>
+</a><a class="card card-cover" href="posts/review-movie.html" data-cat="评测" style="--cat:#c4652f">
+  <div class="card-media" style="background-image:url('../assets/images/cover-sunset.webp')"><span class="card-badge">Movie · ★ 9.8</span></div>
+  <div class="card-body">
+    <div class="card-top"><span class="card-cat">Reviews</span><time>2026-11-18</time></div>
+    <h3 class="card-title">Spirited Away: Only As an Adult Do You Realize It Isn't a Fairy Tale</h3>
+    <p class="card-desc">The Nth rewatch, and each time I see a different age of myself.</p>
+    <span class="card-more">Read more →</span>
+  </div>
+</a><a class="card card-cover" href="posts/works-notes.html" data-cat="作品" style="--cat:#a97b32">
+  <div class="card-media" style="background-image:url('../assets/images/cover-kimono.webp')"><span class="card-badge card-badge-cat">Works</span></div>
+  <div class="card-body">
+    <div class="card-top"><span class="card-cat">Works</span><time>2026-10-15</time></div>
+    <h3 class="card-title">A Photo Series About the City</h3>
+    <p class="card-desc">Capturing the corners of this city through the lens, continually updated.</p>
+    <span class="card-more">Read more →</span>
+  </div>
+</a></div>
+</section></main>
+  <footer class="footer">
+    <span>oledian's Site · Words written, life lived.</span>
+    <span class="footer-meta">© 2026 oledian · <a href="../feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>window.__siteLang="en";</script>
+<script src="../assets/js/fire.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

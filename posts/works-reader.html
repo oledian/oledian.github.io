@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>沉浸阅读器 · Focus Reader · oledian 的小站</title>
+<meta name="description" content="oledian 的个人站：记录影视小说游戏的感受，发布作品，写下每天的心情">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../feed.xml">
+<script src="../assets/js/lang.js"></script>
+</head>
+<body class="theme-dark">
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;CLANNAD：关于家庭与成长的温柔叙事&quot;, &quot;我常用的网站与工具&quot;, &quot;《献给阿尔吉侬的花束》：当智慧从天而降又悄然离去&quot;, &quot;沉浸阅读器 · Focus Reader&quot;, &quot;我做了一个读稿小工具&quot;, &quot;《千与千寻》：长大后才发现这不是童话&quot;, &quot;一组关于城市的摄影&quot;]'>
+  <canvas id="fire-canvas"></canvas>
+  <div class="intro-titles" id="intro-titles"></div>
+  <div class="intro-name" id="intro-name">oledian</div>
+  <button id="skip-intro" class="skip-intro">跳过</button>
+</div>
+<div class="site-banner" data-banner="1">
+  <div class="banner-art"></div>
+  <div class="banner-inner">
+    <div class="brand">
+      <a href="../index.html" class="site-name">oledian 的小站</a>
+      <p class="tagline">在看、在玩、在想、在写</p>
+    </div>
+    <nav class="nav"><a href="../index.html">首页</a><a href="../reviews.html">评测</a><a href="../works.html">作品</a><a href="../links.html">推荐</a><a href="../about.html">关于</a><a href="#" class="lang-switch" id="lang-switch" data-lang="zh" title="中文 / English">EN</a></nav>
+  </div>
+</div>
+<div class="wrap">
+  <main class="main"><article class="post">
+  <div class="post-meta">
+    <span class="cat" style="--cat:#a97b32">作品</span><span class="media-type">网页工具</span><span class="status-badge">已完成</span>
+    <time>2026-11-20</time>
+  </div>
+  <h1 class="post-title">沉浸阅读器 · Focus Reader</h1>
+  
+  <div class="post-body"><h2 id="_1">起因</h2>
+<p>读长篇文章的时候，眼睛总是容易跳行。试过很多方法，最后还是自己做个工具最顺手。</p>
+<h2 id="_2">功能</h2>
+<ul>
+<li><strong>聚焦模式</strong>：高亮当前阅读行，其余变淡</li>
+<li><strong>自定义速度</strong>：按自己的节奏滚动</li>
+<li><strong>本地存储</strong>：阅读进度自动保存，不上传任何数据</li>
+</ul>
+<h2 id="_3">技术</h2>
+<p>纯前端实现，一个 HTML 文件搞定，打开就能用。</p>
+<pre><code class="language-javascript">function highlightCurrentLine() {
+  const lines = document.querySelectorAll('.line');
+  lines.forEach(line =&gt; line.classList.remove('active'));
+  const current = getVisibleCenterLine();
+  if (current) current.classList.add('active');
+}
+</code></pre>
+<p>工具很小，但解决了自己的真实问题。<strong>与其抱怨，不如动手。</strong></p></div>
+  
+  <div class="post-tags"><a class="tag" href="../tag-0.html">#工具</a> <a class="tag" href="../tag-6.html">#前端</a> <a class="tag" href="../tag-1.html">#效率</a></div>
+  <div class="post-nav"><a href="../index.html">← 返回首页</a></div>
+</article></main>
+  <footer class="footer">
+    <span>oledian 的小站 · 用文字记录，用心生活。</span>
+    <span class="footer-meta">© 2026 oledian · <a href="../feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>window.__siteLang="zh";</script>
+<script src="../assets/js/fire.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
