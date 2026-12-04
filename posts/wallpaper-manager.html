@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>壁纸管理器 · Wallpaper Manager · oledian 的小站</title>
+<meta name="description" content="oledian 的个人站：记录影视小说游戏的感受，发布作品，写下每天的心情">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../feed.xml">
+<script src="../assets/js/lang.js"></script>
+</head>
+<body class="theme-dark">
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;CLANNAD：关于家庭与成长的温柔叙事&quot;, &quot;我常用的网站与工具&quot;, &quot;视频墙 · VideoWall&quot;, &quot;《献给阿尔吉侬的花束》：当智慧从天而降又悄然离去&quot;, &quot;壁纸管理器 · Wallpaper Manager&quot;, &quot;《千与千寻》：长大后才发现这不是童话&quot;]'>
+  <canvas id="fire-canvas"></canvas>
+  <div class="intro-titles" id="intro-titles"></div>
+  <div class="intro-name" id="intro-name">oledian</div>
+  <button id="skip-intro" class="skip-intro">跳过</button>
+</div>
+<div class="site-banner" data-banner="1">
+  <div class="banner-art"></div>
+  <div class="banner-inner">
+    <div class="brand">
+      <a href="../index.html" class="site-name">oledian 的小站</a>
+      <p class="tagline">在看、在玩、在想、在写</p>
+    </div>
+    <nav class="nav"><a href="../index.html">首页</a><a href="../reviews.html">评测</a><a href="../works.html">作品</a><a href="../links.html">推荐</a><a href="../about.html">关于</a><a href="#" class="lang-switch" id="lang-switch" data-lang="zh" title="中文 / English">EN</a></nav>
+  </div>
+</div>
+<div class="wrap">
+  <main class="main"><article class="post">
+  <div class="post-meta">
+    <span class="cat" style="--cat:#a97b32">作品</span><span class="media-type">macOS 应用</span><span class="status-badge">已完成</span>
+    <time>2026-11-22</time>
+  </div>
+  <h1 class="post-title">壁纸管理器 · Wallpaper Manager</h1>
+  
+  <div class="post-body"><h2 id="_1">下载了一堆壁纸，然后呢？</h2>
+<p>从网上收集壁纸是件快乐的事，但几千张堆在文件夹里就没什么快乐可言了——重复的、不要的、想换的混在一起。Wallpaper Manager 就是给自己做的整理工具：导入文件夹，剩下的交给它。</p>
+<p><img alt="壁纸管理器主界面" src="../assets/images/shot-wallpaper-manager.webp" /></p>
+<h2 id="_2">主要功能</h2>
+<ul>
+<li><strong>多文件夹管理</strong>：拖进来就行，支持子文件夹、自动去重；来源会记住，下次打开自动加载。图片和视频都认，视频格子在网格里静音循环播放。</li>
+<li><strong>批量改名</strong>：前缀+序号、查找替换、加前后缀三种模式，边输入边实时预览新旧名称。</li>
+<li><strong>批量删除</strong>：按范围、类型、状态筛选，还能叠加文件名正则、大小、分辨率、横竖屏、视频时长等高级过滤。所有删除都是「移到废纸篓」，可恢复。</li>
+<li><strong>内容指纹去重</strong>：按文件大小分组后算头尾指纹，不解码图片就能揪出复本，按「浪费空间」排序，一键清理。</li>
+<li><strong>批量预览</strong>：一窗四图，边看边删——按 <code>→</code> 整页标记「已保留」再翻页，一路筛一路存；误翻了按 <code>←</code> 逐批回看撤销。</li>
+<li><strong>设为壁纸</strong>：图片一键设为桌面壁纸；视频设为动态壁纸，在桌面图标之下静音循环播放，支持多显示器。</li>
+<li><strong>菜单栏常驻</strong>：随时查看当前壁纸、切换候选，不用翻窗口。</li>
+</ul>
+<h2 id="_3">为快而做的优化</h2>
+<p>几千张图要翻得动，靠的是一堆细节：缩略图统一解码到 1000px 并按字节数限制缓存（512MB 上限）、滚动时暂停视频解码、来源列表按文件夹缓存路径键。实测 3505 张图约 <strong>1.9ms/页</strong>，连续翻页不卡顿。</p>
+<h2 id="_4">一点想法</h2>
+<p>这个应用几乎全部是「自己用着不顺手，就顺手改掉」堆出来的：今天嫌找不到某张图，就加搜索；明天误删了一张，就加回看。纯 Swift + AppKit，不联网、不上传任何数据——壁纸是自己的，整理也该在自己机器上完成。</p></div>
+  
+  <div class="post-tags"><a class="tag" href="../tag-0.html">#工具</a> <a class="tag" href="../tag-1.html">#macOS</a> <a class="tag" href="../tag-2.html">#壁纸</a> <a class="tag" href="../tag-3.html">#效率</a></div>
+  <div class="post-nav"><a href="../index.html">← 返回首页</a></div>
+</article></main>
+  <footer class="footer">
+    <span>oledian 的小站 · 用文字记录，用心生活。</span>
+    <span class="footer-meta">© 2026 oledian · <a href="../feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>window.__siteLang="zh";</script>
+<script src="../assets/js/fire.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

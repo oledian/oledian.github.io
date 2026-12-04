@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wallpaper Manager: Order for Thousands of Wallpapers · oledian's Site</title>
+<meta name="description" content="oledian's personal site: thoughts on games, books and films, personal projects, and daily notes">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../../feed.xml">
+<script src="../../assets/js/lang.js"></script>
+</head>
+<body class="theme-dark">
+<div id="intro" class="intro-overlay" aria-hidden="true" data-titles='[&quot;CLANNAD: A Tender Story of Family and Growing Up&quot;, &quot;Websites and Tools I Use Often&quot;, &quot;VideoWall: A Wall That Moves&quot;, &quot;Flowers for Algernon: When Intelligence Descends, Then Quietly Leaves&quot;, &quot;Wallpaper Manager: Order for Thousands of Wallpapers&quot;, &quot;Spirited Away: Only As an Adult Do You Realize It Isn't a Fairy Tale&quot;]'>
+  <canvas id="fire-canvas"></canvas>
+  <div class="intro-titles" id="intro-titles"></div>
+  <div class="intro-name" id="intro-name">oledian</div>
+  <button id="skip-intro" class="skip-intro">Skip</button>
+</div>
+<div class="site-banner" data-banner="1">
+  <div class="banner-art"></div>
+  <div class="banner-inner">
+    <div class="brand">
+      <a href="../index.html" class="site-name">oledian's Site</a>
+      <p class="tagline">Watching · Playing · Thinking · Writing</p>
+    </div>
+    <nav class="nav"><a href="../index.html">Home</a><a href="../reviews.html">Reviews</a><a href="../works.html">Works</a><a href="../links.html">Links</a><a href="../about.html">About</a><a href="#" class="lang-switch" id="lang-switch" data-lang="en" title="中文 / English">中文</a></nav>
+  </div>
+</div>
+<div class="wrap">
+  <main class="main"><article class="post">
+  <div class="post-meta">
+    <span class="cat" style="--cat:#a97b32">Works</span><span class="media-type">macOS App</span><span class="status-badge">Completed</span>
+    <time>2026-11-22</time>
+  </div>
+  <h1 class="post-title">Wallpaper Manager: Order for Thousands of Wallpapers</h1>
+  
+  <div class="post-body"><h2 id="you-downloaded-a-pile-of-wallpapers-now-what">You downloaded a pile of wallpapers. Now what?</h2>
+<p>Collecting wallpapers is fun — until a few thousand of them pile up in one folder. Duplicates, rejects and favorites all mixed together. Wallpaper Manager is the organizer I built for myself: drop in a folder and let it handle the rest.</p>
+<p><img alt="Wallpaper Manager main window" src="../assets/images/shot-wallpaper-manager.webp" /></p>
+<h2 id="features">Features</h2>
+<ul>
+<li><strong>Multiple folders</strong>: drag them in; subfolders included, duplicates removed automatically. Sources are remembered and reloaded next launch. Images and videos both work, and video cells loop silently in the grid.</li>
+<li><strong>Batch rename</strong>: prefix + number, find &amp; replace, or add prefix/suffix — all with a live preview of old and new names.</li>
+<li><strong>Batch delete</strong>: filter by scope, type and status, plus advanced filters for filename regex, size, resolution, orientation and video duration. Every deletion goes to Trash, so it's recoverable.</li>
+<li><strong>Content-fingerprint dedupe</strong>: group by file size, then hash head and tail bytes without decoding images; results are sorted by wasted space and cleaned up in one click.</li>
+<li><strong>Batch preview</strong>: four images per window — press <code>→</code> to mark a whole page "kept" and move on, or <code>←</code> to step back and undo a mis-mark.</li>
+<li><strong>Set as wallpaper</strong>: one click for a still image; videos become live wallpapers looping silently beneath your desktop icons, with multi-display support.</li>
+<li><strong>Menu bar companion</strong>: see the current wallpaper and switch candidates without hunting for a window.</li>
+</ul>
+<h2 id="built-for-speed">Built for speed</h2>
+<p>Flipping through thousands of images needs attention to detail: thumbnails decoded to 1000px with a 512MB byte-budget cache, video decoding paused while scrolling, per-folder path keys cached for the source list. Measured at ~1.9 ms per page over 3,505 images — page after page, with no stutter.</p>
+<h2 id="a-thought">A thought</h2>
+<p>Almost every feature came from "this is annoying, let me fix it": a search when I couldn't find an image, an undo when I marked the wrong one. It's pure Swift + AppKit — no network, no uploads. Wallpapers are mine, and tidying them should happen on my own machine.</p></div>
+  
+  <div class="post-tags"><a class="tag" href="../tag-0.html">#Tool</a> <a class="tag" href="../tag-3.html">#macOS</a> <a class="tag" href="../tag-1.html">#Wallpaper</a> <a class="tag" href="../tag-5.html">#Productivity</a></div>
+  <div class="post-nav"><a href="../index.html">← Back to home</a></div>
+</article></main>
+  <footer class="footer">
+    <span>oledian's Site · Words written, life lived.</span>
+    <span class="footer-meta">© 2026 oledian · <a href="../../feed.xml">RSS</a></span>
+  </footer>
+</div>
+<script>window.__siteLang="en";</script>
+<script src="../../assets/js/fire.js"></script>
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>
