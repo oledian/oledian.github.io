@@ -374,6 +374,15 @@ body:not(.theme-dark) .banner-art { opacity: 0; }
 .item-tags { display: flex; flex-wrap: wrap; gap: 12px; }
 .year { font-size: 15px; font-weight: 600; margin: 36px 0 4px; color: var(--fire); letter-spacing: 1px; }
 
+/* ---------- 移植页 ---------- */
+.port-group { font-size: 16px; font-weight: 600; margin: 30px 0 14px; display: flex;
+  align-items: center; gap: 9px; color: var(--text); }
+.port-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--port);
+  box-shadow: 0 0 0 4px rgba(var(--tint-rgb),.12); flex: 0 0 10px; }
+.port-count { font-size: 12px; font-weight: 500; color: var(--muted);
+  background: rgba(var(--tint-rgb),.09); padding: 2px 9px; border-radius: 10px; }
+.port-original { font-size: 12px; color: var(--fire); margin: 0 0 6px; }
+
 /* ---------- 作品网格 ---------- */
 .work-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; margin-top: 24px; }
 .work-card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 16px;
